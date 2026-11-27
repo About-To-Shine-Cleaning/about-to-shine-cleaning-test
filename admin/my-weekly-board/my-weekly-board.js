@@ -20,7 +20,7 @@ const EMPLOYEES = {
   E05: "Alison Walck",
   E06: "Laurie Litzenberger",
   E07: "Jill Goetz",
-  E08: "Employee Eight",
+  E08: "Sierra Mist",
   E09: "Employee Nine",
   E10: "Employee Ten"
 };
